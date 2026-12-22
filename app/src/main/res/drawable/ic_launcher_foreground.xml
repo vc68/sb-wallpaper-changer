@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- photo card -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,34h36a8,8 0 0 1 8,8v28a8,8 0 0 1 -8,8h-36a8,8 0 0 1 -8,-8v-28a8,8 0 0 1 8,-8z" />
+    <!-- sun -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M67,41a5,5 0 1 0 0.01,0z" />
+    <!-- mountains -->
+    <path
+        android:fillColor="#4F46E5"
+        android:pathData="M30,72 L44,54 L53,65 L60,57 L78,72 Z" />
+    <!-- sparkle -->
+    <path
+        android:fillColor="#FCD34D"
+        android:pathData="M84,20 L85.6,26.4 L92,28 L85.6,29.6 L84,36 L82.4,29.6 L76,28 L82.4,26.4 Z" />
+</vector>

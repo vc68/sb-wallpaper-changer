@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#A5B4FC</color>
+    <color name="on_primary">#1E1B4B</color>
+    <color name="primary_container">#312E81</color>
+    <color name="on_primary_container">#E0E7FF</color>
+    <color name="secondary">#7DD3FC</color>
+    <color name="on_secondary">#082F49</color>
+    <color name="secondary_container">#0C4A6E</color>
+    <color name="on_secondary_container">#E0F2FE</color>
+    <color name="tertiary">#FCD34D</color>
+    <color name="on_tertiary">#451A03</color>
+    <color name="tertiary_container">#78350F</color>
+    <color name="on_tertiary_container">#FEF3C7</color>
+    <color name="error">#F87171</color>
+    <color name="on_error">#450A0A</color>
+    <color name="error_container">#7F1D1D</color>
+    <color name="on_error_container">#FEE2E2</color>
+
+    <color name="background">#0F0F14</color>
+    <color name="on_background">#E7E7F0</color>
+    <color name="surface">#0F0F14</color>
+    <color name="on_surface">#E7E7F0</color>
+    <color name="surface_variant">#23232E</color>
+    <color name="on_surface_variant">#A8A8BC</color>
+    <color name="surface_container_lowest">#0B0B10</color>
+    <color name="surface_container_low">#15151C</color>
+    <color name="surface_container">#1A1A23</color>
+    <color name="surface_container_high">#20202B</color>
+    <color name="surface_container_highest">#282835</color>
+    <color name="outline">#8E8EA6</color>
+    <color name="outline_variant">#32323F</color>
+    <color name="scrim">#000000</color>
+    <color name="inverse_surface">#E7E7F0</color>
+    <color name="inverse_on_surface">#1B1B22</color>
+    <color name="inverse_primary">#4F46E5</color>
+
+    <color name="hero_gradient_start">#4338CA</color>
+    <color name="hero_gradient_end">#7C3AED</color>
+    <color name="hero_on">#FFFFFF</color>
+    <color name="hero_on_secondary">#E0E7FF</color>
+    <color name="card_placeholder">#23232E</color>
+    <color name="scrim_transparent">#00000000</color>
+    <color name="scrim_dark">#D9000000</color>
+</resources>

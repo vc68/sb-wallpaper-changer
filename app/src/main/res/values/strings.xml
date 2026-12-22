@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SB Wallpaper Changer</string>
+    <string name="live_wallpaper_label">SB Wallpaper Changer</string>
+    <string name="live_wallpaper_desc">Rotating wallpaper for home and lock screen</string>
+
+    <!-- Home -->
+    <string name="home_subtitle">Home &amp; lock screen live wallpaper</string>
+    <string name="status_active_title">Live wallpaper is running</string>
+    <string name="status_active_subtitle">Home and lock screen are powered by SB Wallpaper Changer</string>
+    <string name="status_live_on">Live</string>
+    <string name="status_live_off">Off</string>
+    <string name="status_inactive_title">Live wallpaper is not set</string>
+    <string name="status_inactive_subtitle">Set SB Wallpaper Changer as your live wallpaper to get started</string>
+    <string name="action_set_wallpaper">Set as live wallpaper</string>
+    <string name="action_open_wallpaper_settings">Wallpaper settings</string>
+    <string name="action_next_image">Next image</string>
+    <string name="toast_next_image_done">Switched to the next image</string>
+    <string name="toast_next_image_unavailable">Turn on image rotation first to switch images</string>
+    <string name="toast_no_wallpaper_chooser">Live wallpaper chooser not found</string>
+    <string name="toast_set_wallpaper_first">Set SB Wallpaper Changer as live wallpaper first</string>
+    <string name="section_categories">Wallpaper categories</string>
+    <string name="section_rotation">Rotation &amp; triggers</string>
+    <string name="section_quality">Quality &amp; display</string>
+    <string name="section_other">Other</string>
+    <string name="footer_credit">Modern rewrite of the classic SB Wallpaper Changer · v%1$s</string>
+
+    <!-- Categories -->
+    <string name="cat_portrait">Portrait home</string>
+    <string name="cat_landscape">Landscape home</string>
+    <string name="cat_lock_portrait">Portrait lock screen</string>
+    <string name="cat_lock_landscape">Landscape lock screen</string>
+    <string name="cat_badge_default">Default</string>
+    <string name="cat_follow">Follows %1$s</string>
+    <string name="cat_mode_single">Single image</string>
+    <string name="cat_mode_rotate">Rotating · %1$d images</string>
+    <string name="cat_mode_rotate_empty">Rotating · no images</string>
+    <string name="cat_mode_single_empty">No image selected</string>
+    <string name="cat_switch_independent">Independent</string>
+    <string name="cat_switch_independent_desc">Use a separate image set for %1$s</string>
+    <string name="category_card_desc">Open %1$s settings</string>
+    <string name="category_title">%1$s</string>
+
+    <!-- Category detail -->
+    <string name="category_subtitle_single">Single image</string>
+    <string name="category_subtitle_rotate">Rotating · %1$d images</string>
+    <string name="category_subtitle_empty">Not configured</string>
+    <string name="mode_single">Single image</string>
+    <string name="mode_rotate">Image rotation</string>
+    <string name="single_section_title">Image</string>
+    <string name="single_pick">Choose image</string>
+    <string name="single_replace">Replace image</string>
+    <string name="single_remove">Remove image</string>
+    <string name="single_empty">No image selected yet</string>
+    <string name="single_empty_hint">Pick a photo to show on %1$s</string>
+    <string name="single_removed">Image removed</string>
+    <string name="single_ready">Ready to show on %1$s</string>
+    <string name="single_import_failed">Could not import the image</string>
+    <string name="rotate_section_title">Image sources</string>
+    <string name="rotate_summary">%1$d images from %2$d sources</string>
+    <string name="rotate_empty">No images yet</string>
+    <string name="rotate_empty_hint">Add photos or a folder to start rotating</string>
+    <string name="add_images">Add images</string>
+    <string name="add_folder">Add folder</string>
+    <string name="source_type_image">Image</string>
+    <string name="source_type_folder">Folder</string>
+    <string name="remove_source_title">Remove source?</string>
+    <string name="remove_source_message">Remove “%1$s” from this category?</string>
+    <string name="remove">Remove</string>
+    <string name="cancel">Cancel</string>
+    <string name="source_removed">Removed</string>
+    <string name="next_image">Next image</string>
+    <string name="next_hint_rotate">Switches using the current order and applies instantly</string>
+    <string name="next_hint_single">Turn on image rotation to switch images</string>
+    <string name="display_section_title">Display</string>
+    <string name="setting_resize_method">Scale mode</string>
+    <string name="setting_fix_image">Fix image (no scroll)</string>
+    <string name="setting_fix_image_summary">Disable parallax scrolling and center the image</string>
+    <string name="setting_border_color">Border color</string>
+    <string name="setting_border_color_summary">Fill color around images that do not cover the screen</string>
+    <string name="overlay_section_title">Overlay</string>
+    <string name="setting_overlay_enabled">Color overlay</string>
+    <string name="setting_overlay_enabled_summary">Tint the wallpaper with a color and opacity</string>
+    <string name="setting_overlay_color">Overlay color</string>
+    <string name="setting_overlay_alpha">Opacity</string>
+    <string name="color_picker_title">Choose color</string>
+    <string name="done">Done</string>
+    <string name="preview_current">Current image</string>
+    <string name="preview_latest">Latest: %1$s</string>
+    <string name="preview_hint_rotate">Add images to preview</string>
+    <string name="preview_hint_single">Pick an image to preview</string>
+
+    <!-- Resize methods -->
+    <string name="resize_height">Fit height</string>
+    <string name="resize_height_desc">Fill the screen height; wider images scroll horizontally</string>
+    <string name="resize_width">Fit width</string>
+    <string name="resize_width_desc">Fill the screen width; taller images are cropped</string>
+    <string name="resize_entire">Entire image</string>
+    <string name="resize_entire_desc">Show the whole image and add borders if needed</string>
+    <string name="resize_no_borders">No borders</string>
+    <string name="resize_no_borders_desc">Fill the screen completely and crop the overflow</string>
+
+    <!-- Rotation & triggers -->
+    <string name="setting_trigger_timer">Timer rotation</string>
+    <string name="setting_trigger_timer_summary">Switch to the next image at a fixed interval</string>
+    <string name="setting_interval">Interval</string>
+    <string name="interval_summary_seconds">%1$d seconds</string>
+    <string name="interval_summary_minutes">%1$d minutes</string>
+    <string name="interval_summary_hours">%1$d hours</string>
+    <string name="interval_dialog_title">Rotation interval</string>
+    <string name="interval_custom_label">Interval in seconds</string>
+    <string name="interval_helper">%1$d – %2$d seconds</string>
+    <string name="interval_invalid">Enter a value between %1$d and %2$d</string>
+    <string name="interval_preset_30s">30 sec</string>
+    <string name="interval_preset_1m">1 min</string>
+    <string name="interval_preset_5m">5 min</string>
+    <string name="interval_preset_15m">15 min</string>
+    <string name="interval_preset_30m">30 min</string>
+    <string name="interval_preset_1h">1 hour</string>
+    <string name="interval_preset_6h">6 hours</string>
+    <string name="interval_preset_1d">1 day</string>
+    <string name="setting_trigger_lock">Switch on lock / unlock</string>
+    <string name="setting_trigger_lock_summary">Show the next image whenever the screen is locked or unlocked</string>
+    <string name="setting_trigger_rotation">Switch on rotation</string>
+    <string name="setting_trigger_rotation_summary">Show the next image when the screen orientation changes</string>
+    <string name="setting_trigger_double_tap">Double tap to switch</string>
+    <string name="setting_trigger_double_tap_summary">Double tap the home screen to show the next image</string>
+    <string name="setting_order">Rotation order</string>
+    <string name="setting_effect">Transition effect</string>
+    <string name="setting_effect_on_unlock">Play effect on unlock</string>
+    <string name="setting_effect_on_unlock_summary">Animate the change back to the home wallpaper</string>
+    <string name="order_normal">Name order</string>
+    <string name="order_normal_desc">Show images in file name order</string>
+    <string name="order_shuffle">Shuffle</string>
+    <string name="order_shuffle_desc">Shuffle all images and reshuffle after the last one</string>
+    <string name="order_random">Random</string>
+    <string name="order_random_desc">Pick a random image each time</string>
+    <string name="effect_none">None</string>
+    <string name="effect_none_desc">Switch instantly</string>
+    <string name="effect_fade_black">Fade through black</string>
+    <string name="effect_fade_black_desc">Smooth 0.9 s fade through black</string>
+    <string name="effect_fade_black_fast">Fade through black (fast)</string>
+    <string name="effect_fade_black_fast_desc">Quick 0.4 s fade through black</string>
+    <string name="effect_fade_border_color">Fade through border color</string>
+    <string name="effect_fade_border_color_desc">Smooth 0.9 s fade through the border color</string>
+    <string name="effect_fade_border_color_fast">Fade through border color (fast)</string>
+    <string name="effect_fade_border_color_fast_desc">Quick 0.4 s fade through the border color</string>
+
+    <!-- Quality -->
+    <string name="setting_include_subdirs">Include subfolders</string>
+    <string name="setting_include_subdirs_summary">Scan subfolders of added folders</string>
+    <string name="setting_low_res">Lower resolution</string>
+    <string name="setting_low_res_summary">Half resolution: blurrier but uses much less memory</string>
+    <string name="setting_16bit">Lower color depth (16-bit)</string>
+    <string name="setting_16bit_summary">RGB 565: less memory and faster upload, slight banding possible</string>
+    <string name="setting_reduce_texture">Reduce max texture size</string>
+    <string name="setting_reduce_texture_summary">Halve the GPU texture limit for very wide images</string>
+    <string name="setting_exclude_status_bar">Exclude status bar</string>
+    <string name="setting_exclude_status_bar_summary">Keep the image away from the top bar</string>
+    <string name="setting_exclude_nav_bar">Exclude navigation bar</string>
+    <string name="setting_exclude_nav_bar_summary">Keep the image away from the bottom bar</string>
+    <string name="setting_interpolation">Texture filtering</string>
+    <string name="interpolation_linear">Linear (default)</string>
+    <string name="interpolation_linear_desc">Smooth scaling</string>
+    <string name="interpolation_nearest">Nearest</string>
+    <string name="interpolation_nearest_desc">Sharp pixels, faster</string>
+    <string name="interpolation_auto">Auto</string>
+    <string name="interpolation_auto_desc">Nearest for small images, linear otherwise</string>
+
+    <!-- Other -->
+    <string name="other_licenses">Open source licenses</string>
+    <string name="other_about">About &amp; credits</string>
+    <string name="about_title">About</string>
+    <string name="about_body">SB Wallpaper Changer %1$s\n\nA modern, ad-free rewrite of the classic SB Wallpaper Changer by shirobakama.\n\n• Separate portrait / landscape image sets for home and lock screen\n• Rotate by timer, lock / unlock, rotation, double tap or home screen widget\n• Five transition effects, four scale modes, overlay and border colors\n• No ads, no tracking, no permissions required\n\nThis project is not affiliated with the original author.\nLicensed under the MIT License.</string>
+    <string name="licenses_title">Open source licenses</string>
+    <string name="licenses_body">This app is built with the following open source components:\n\n• AndroidX (Core, AppCompat, Activity, RecyclerView, Lifecycle, ExifInterface) — Apache License 2.0\n• Material Components for Android — Apache License 2.0\n• Kotlin &amp; kotlinx.coroutines — Apache License 2.0\n\nOriginal app concept and name: SB Wallpaper Changer by shirobakama. This is an independent clean-room rewrite.</string>
+    <string name="close">Close</string>
+
+    <!-- Errors shown on the wallpaper itself -->
+    <string name="err_not_selected_title">No image selected</string>
+    <string name="err_not_selected_detail">Open the app and choose an image for this category.</string>
+    <string name="err_image_missing_title">Image not found</string>
+    <string name="err_image_missing_detail">%1$s was removed or moved. Pick it again in the app.</string>
+    <string name="err_decode_title">Cannot open image</string>
+    <string name="err_decode_detail">%1$s could not be decoded. Try another image.</string>
+    <string name="err_no_files_title">No images found</string>
+    <string name="err_no_files_detail">The selected folder is empty or access was revoked.</string>
+
+    <!-- Widget -->
+    <string name="widget_normal_label">SB Wallpaper Changer</string>
+    <string name="widget_transparent_label">SB Wallpaper Changer (transparent)</string>
+    <string name="widget_desc">Tap to switch to the next wallpaper</string>
+    <string name="cd_widget">Switch wallpaper</string>
+    <string name="cd_preview">Wallpaper preview</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_remove">Remove</string>
+
+    <!-- Color names -->
+    <string name="color_black">Black</string>
+    <string name="color_charcoal">Charcoal</string>
+    <string name="color_white">White</string>
+    <string name="color_gray">Gray</string>
+    <string name="color_red">Red</string>
+    <string name="color_orange">Orange</string>
+    <string name="color_amber">Amber</string>
+    <string name="color_yellow">Yellow</string>
+    <string name="color_lime">Lime</string>
+    <string name="color_green">Green</string>
+    <string name="color_teal">Teal</string>
+    <string name="color_cyan">Cyan</string>
+    <string name="color_blue">Blue</string>
+    <string name="color_indigo">Indigo</string>
+    <string name="color_violet">Violet</string>
+    <string name="color_pink">Pink</string>
+    <string name="color_brown">Brown</string>
+    <string name="color_navy">Navy</string>
+    <string name="color_cream">Cream</string>
+    <string name="color_sky">Sky</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="page_margin">16dp</dimen>
+    <dimen name="card_radius">24dp</dimen>
+    <dimen name="card_radius_small">16dp</dimen>
+    <dimen name="category_preview_height">168dp</dimen>
+    <dimen name="category_detail_preview_height">280dp</dimen>
+    <dimen name="swatch_size">44dp</dimen>
+</resources>

@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SB 壁纸切换</string>
+    <string name="live_wallpaper_label">SB 壁纸切换</string>
+    <string name="live_wallpaper_desc">支持桌面与锁屏的自动轮换动态壁纸</string>
+
+    <!-- 主页 -->
+    <string name="home_subtitle">桌面与锁屏动态壁纸</string>
+    <string name="status_active_title">动态壁纸运行中</string>
+    <string name="status_active_subtitle">桌面与锁屏正在使用 SB 壁纸切换</string>
+    <string name="status_live_on">运行中</string>
+    <string name="status_live_off">未启用</string>
+    <string name="status_inactive_title">尚未启用动态壁纸</string>
+    <string name="status_inactive_subtitle">将 SB 壁纸切换设为动态壁纸后即可开始使用</string>
+    <string name="action_set_wallpaper">设为动态壁纸</string>
+    <string name="action_open_wallpaper_settings">壁纸设置</string>
+    <string name="action_next_image">下一张</string>
+    <string name="toast_next_image_done">已切换到下一张</string>
+    <string name="toast_next_image_unavailable">请先开启图片轮换才能切换图片</string>
+    <string name="toast_no_wallpaper_chooser">未找到动态壁纸选择器</string>
+    <string name="toast_set_wallpaper_first">请先将 SB 壁纸切换设为动态壁纸</string>
+    <string name="section_categories">壁纸分类</string>
+    <string name="section_rotation">轮换与触发</string>
+    <string name="section_quality">画质与适配</string>
+    <string name="section_other">其他</string>
+    <string name="footer_credit">经典 SB Wallpaper Changer 的现代重构版 · v%1$s</string>
+
+    <!-- 分类 -->
+    <string name="cat_portrait">竖屏桌面</string>
+    <string name="cat_landscape">横屏桌面</string>
+    <string name="cat_lock_portrait">竖屏锁屏</string>
+    <string name="cat_lock_landscape">横屏锁屏</string>
+    <string name="cat_badge_default">默认</string>
+    <string name="cat_follow">跟随%1$s</string>
+    <string name="cat_mode_single">单张图片</string>
+    <string name="cat_mode_rotate">轮换 · %1$d 张</string>
+    <string name="cat_mode_rotate_empty">轮换 · 暂无图片</string>
+    <string name="cat_mode_single_empty">未选择图片</string>
+    <string name="cat_switch_independent">独立设置</string>
+    <string name="cat_switch_independent_desc">为%1$s单独设置图片</string>
+    <string name="category_card_desc">打开%1$s设置</string>
+
+    <!-- 分类详情 -->
+    <string name="category_subtitle_single">单张图片</string>
+    <string name="category_subtitle_rotate">轮换 · %1$d 张</string>
+    <string name="category_subtitle_empty">尚未配置</string>
+    <string name="mode_single">单张图片</string>
+    <string name="mode_rotate">图片轮换</string>
+    <string name="single_section_title">图片</string>
+    <string name="single_pick">选择图片</string>
+    <string name="single_replace">更换图片</string>
+    <string name="single_remove">移除图片</string>
+    <string name="single_empty">还没有选择图片</string>
+    <string name="single_empty_hint">选择一张照片显示在%1$s</string>
+    <string name="single_removed">已移除图片</string>
+    <string name="single_ready">已就绪，将显示在%1$s</string>
+    <string name="single_import_failed">图片导入失败</string>
+    <string name="rotate_section_title">图片来源</string>
+    <string name="rotate_summary">共 %1$d 张图片 · %2$d 个来源</string>
+    <string name="rotate_empty">还没有图片</string>
+    <string name="rotate_empty_hint">添加照片或文件夹即可开始轮换</string>
+    <string name="add_images">添加图片</string>
+    <string name="add_folder">添加文件夹</string>
+    <string name="source_type_image">图片</string>
+    <string name="source_type_folder">文件夹</string>
+    <string name="remove_source_title">移除来源？</string>
+    <string name="remove_source_message">确定从此分类中移除“%1$s”吗？</string>
+    <string name="remove">移除</string>
+    <string name="cancel">取消</string>
+    <string name="source_removed">已移除</string>
+    <string name="next_image">下一张</string>
+    <string name="next_hint_rotate">按当前轮换顺序切换，立即在壁纸生效</string>
+    <string name="next_hint_single">开启“图片轮换”后才能切换图片</string>
+    <string name="display_section_title">显示方式</string>
+    <string name="setting_resize_method">缩放方式</string>
+    <string name="setting_fix_image">固定图片（不平移）</string>
+    <string name="setting_fix_image_summary">关闭桌面滚动时的视差效果，并居中显示</string>
+    <string name="setting_border_color">边框颜色</string>
+    <string name="setting_border_color_summary">图片未铺满屏幕时四周的填充颜色</string>
+    <string name="overlay_section_title">叠加层</string>
+    <string name="setting_overlay_enabled">叠加颜色</string>
+    <string name="setting_overlay_enabled_summary">给壁纸蒙上一层颜色与透明度</string>
+    <string name="setting_overlay_color">叠加颜色</string>
+    <string name="setting_overlay_alpha">透明度</string>
+    <string name="color_picker_title">选择颜色</string>
+    <string name="done">完成</string>
+    <string name="preview_current">当前图片</string>
+    <string name="preview_latest">最新：%1$s</string>
+    <string name="preview_hint_rotate">添加图片后即可预览</string>
+    <string name="preview_hint_single">选择图片后即可预览</string>
+
+    <!-- 缩放方式 -->
+    <string name="resize_height">适应高度</string>
+    <string name="resize_height_desc">铺满屏幕高度，较宽的图片可随桌面滚动</string>
+    <string name="resize_width">适应宽度</string>
+    <string name="resize_width_desc">铺满屏幕宽度，超出部分纵向裁剪</string>
+    <string name="resize_entire">完整显示</string>
+    <string name="resize_entire_desc">显示整张图片，必要时填充边框</string>
+    <string name="resize_no_borders">无边框</string>
+    <string name="resize_no_borders_desc">完全铺满屏幕，裁剪超出部分</string>
+
+    <!-- 轮换与触发 -->
+    <string name="setting_trigger_timer">定时轮换</string>
+    <string name="setting_trigger_timer_summary">每隔固定时间自动切换到下一张</string>
+    <string name="setting_interval">轮换间隔</string>
+    <string name="interval_summary_seconds">%1$d 秒</string>
+    <string name="interval_summary_minutes">%1$d 分钟</string>
+    <string name="interval_summary_hours">%1$d 小时</string>
+    <string name="interval_dialog_title">轮换间隔</string>
+    <string name="interval_custom_label">间隔（秒）</string>
+    <string name="interval_helper">范围 %1$d – %2$d 秒</string>
+    <string name="interval_invalid">请输入 %1$d 到 %2$d 之间的数值</string>
+    <string name="interval_preset_30s">30 秒</string>
+    <string name="interval_preset_1m">1 分钟</string>
+    <string name="interval_preset_5m">5 分钟</string>
+    <string name="interval_preset_15m">15 分钟</string>
+    <string name="interval_preset_30m">30 分钟</string>
+    <string name="interval_preset_1h">1 小时</string>
+    <string name="interval_preset_6h">6 小时</string>
+    <string name="interval_preset_1d">1 天</string>
+    <string name="setting_trigger_lock">锁屏 / 解锁时切换</string>
+    <string name="setting_trigger_lock_summary">每次锁屏或解锁时显示下一张图片</string>
+    <string name="setting_trigger_rotation">旋转屏幕时切换</string>
+    <string name="setting_trigger_rotation_summary">屏幕方向改变时显示下一张图片</string>
+    <string name="setting_trigger_double_tap">双击桌面切换</string>
+    <string name="setting_trigger_double_tap_summary">在桌面双击即可显示下一张图片</string>
+    <string name="setting_order">轮换顺序</string>
+    <string name="setting_effect">切换效果</string>
+    <string name="setting_effect_on_unlock">解锁时播放效果</string>
+    <string name="setting_effect_on_unlock_summary">解锁回到桌面壁纸时播放过渡动画</string>
+    <string name="order_normal">按名称顺序</string>
+    <string name="order_normal_desc">按文件名顺序依次显示</string>
+    <string name="order_shuffle">洗牌</string>
+    <string name="order_shuffle_desc">打乱全部图片，播放完后重新洗牌</string>
+    <string name="order_random">随机</string>
+    <string name="order_random_desc">每次随机挑选一张</string>
+    <string name="effect_none">无</string>
+    <string name="effect_none_desc">立即切换</string>
+    <string name="effect_fade_black">淡入淡出（黑）</string>
+    <string name="effect_fade_black_desc">0.9 秒平滑地经过黑色过渡</string>
+    <string name="effect_fade_black_fast">淡入淡出（黑，快速）</string>
+    <string name="effect_fade_black_fast_desc">0.4 秒快速经过黑色过渡</string>
+    <string name="effect_fade_border_color">淡入淡出（边框色）</string>
+    <string name="effect_fade_border_color_desc">0.9 秒平滑地经过边框色过渡</string>
+    <string name="effect_fade_border_color_fast">淡入淡出（边框色，快速）</string>
+    <string name="effect_fade_border_color_fast_desc">0.4 秒快速经过边框色过渡</string>
+
+    <!-- 画质 -->
+    <string name="setting_include_subdirs">包含子文件夹</string>
+    <string name="setting_include_subdirs_summary">扫描已添加文件夹中的子文件夹</string>
+    <string name="setting_low_res">低分辨率模式</string>
+    <string name="setting_low_res_summary">使用一半分辨率：略模糊，但占用内存大幅降低</string>
+    <string name="setting_16bit">16 位色深</string>
+    <string name="setting_16bit_summary">RGB 565：更省内存、上传更快，可能出现轻微色带</string>
+    <string name="setting_reduce_texture">降低最大纹理尺寸</string>
+    <string name="setting_reduce_texture_summary">将 GPU 纹理上限减半，适合超宽图片</string>
+    <string name="setting_exclude_status_bar">排除状态栏</string>
+    <string name="setting_exclude_status_bar_summary">避免图片被顶部状态栏遮挡</string>
+    <string name="setting_exclude_nav_bar">排除导航栏</string>
+    <string name="setting_exclude_nav_bar_summary">避免图片被底部导航栏遮挡</string>
+    <string name="setting_interpolation">纹理过滤</string>
+    <string name="interpolation_linear">线性（默认）</string>
+    <string name="interpolation_linear_desc">缩放平滑</string>
+    <string name="interpolation_nearest">最近邻</string>
+    <string name="interpolation_nearest_desc">像素锐利，速度更快</string>
+    <string name="interpolation_auto">自动</string>
+    <string name="interpolation_auto_desc">小图用最近邻，其余用线性</string>
+
+    <!-- 其他 -->
+    <string name="other_licenses">开源许可</string>
+    <string name="other_about">关于与致谢</string>
+    <string name="about_title">关于</string>
+    <string name="about_body">SB 壁纸切换 %1$s\n\n经典 SB Wallpaper Changer（作者 shirobakama）的现代无广告重构版。\n\n• 桌面与锁屏分别支持竖屏 / 横屏图片集\n• 支持定时、锁屏 / 解锁、旋转屏幕、双击桌面和桌面小组件触发切换\n• 五种过渡效果、四种缩放方式、边框色与叠加色\n• 无广告、无统计、无需任何权限\n\n本项目与原作者无关。\n基于 MIT 许可证开源。</string>
+    <string name="licenses_title">开源许可</string>
+    <string name="licenses_body">本应用使用了以下开源组件：\n\n• AndroidX（Core、AppCompat、Activity、RecyclerView、Lifecycle、ExifInterface）— Apache License 2.0\n• Material Components for Android — Apache License 2.0\n• Kotlin 与 kotlinx.coroutines — Apache License 2.0\n\n原应用创意与名称：SB Wallpaper Changer（作者 shirobakama）。本项目为独立重写实现。</string>
+    <string name="close">关闭</string>
+
+    <!-- 壁纸上的错误提示 -->
+    <string name="err_not_selected_title">未选择图片</string>
+    <string name="err_not_selected_detail">请打开应用，为此分类选择一张图片。</string>
+    <string name="err_image_missing_title">图片不存在</string>
+    <string name="err_image_missing_detail">%1$s 已被删除或移动，请在应用中重新选择。</string>
+    <string name="err_decode_title">无法打开图片</string>
+    <string name="err_decode_detail">%1$s 解码失败，请尝试其他图片。</string>
+    <string name="err_no_files_title">未找到图片</string>
+    <string name="err_no_files_detail">所选文件夹为空，或访问权限已被收回。</string>
+
+    <!-- 小组件 -->
+    <string name="widget_normal_label">SB 壁纸切换</string>
+    <string name="widget_transparent_label">SB 壁纸切换（透明）</string>
+    <string name="widget_desc">点按切换到下一张壁纸</string>
+    <string name="cd_widget">切换壁纸</string>
+    <string name="cd_preview">壁纸预览</string>
+    <string name="cd_back">返回</string>
+    <string name="cd_remove">移除</string>
+
+    <!-- 颜色名称 -->
+    <string name="color_black">黑色</string>
+    <string name="color_charcoal">炭黑</string>
+    <string name="color_white">白色</string>
+    <string name="color_gray">灰色</string>
+    <string name="color_red">红色</string>
+    <string name="color_orange">橙色</string>
+    <string name="color_amber">琥珀色</string>
+    <string name="color_yellow">黄色</string>
+    <string name="color_lime">青柠色</string>
+    <string name="color_green">绿色</string>
+    <string name="color_teal">青色</string>
+    <string name="color_cyan">天青色</string>
+    <string name="color_blue">蓝色</string>
+    <string name="color_indigo">靛蓝色</string>
+    <string name="color_violet">紫罗兰色</string>
+    <string name="color_pink">粉色</string>
+    <string name="color_brown">棕色</string>
+    <string name="color_navy">藏青色</string>
+    <string name="color_cream">奶油色</string>
+    <string name="color_sky">天蓝色</string>
+</resources>
